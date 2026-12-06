@@ -194,7 +194,7 @@ document.querySelectorAll('audio').forEach(function(a){
 (function(){
   var f=document.getElementById('form-contrata'),st=document.getElementById('form-estado');
   if(!f)return;
-  if(/[?&]enviado=1/.test(location.search)){st.textContent='Gracias. Recibimos tu mensaje. Te responderemos pronto.';}
+  if(/[?&]enviado=1/.test(location.search)){setTimeout(function(){st.textContent='Gracias. Recibimos tu mensaje. Te responderemos pronto.';st.focus()},400);}
   function msg(t){st.textContent='';setTimeout(function(){st.textContent=t;st.focus()},50)}
   f.addEventListener('submit',function(e){
     e.preventDefault();
@@ -202,15 +202,10 @@ document.querySelectorAll('audio').forEach(function(a){
     for(var i=0;i<campos.length;i++){var el=document.getElementById(campos[i][0]);
       if(!el.value.trim()){msg('Falta '+campos[i][1]+'. Escríbelo para poder enviar.');el.setAttribute('aria-invalid','true');setTimeout(function(x){return function(){x.focus()}}(el),400);return}
       el.removeAttribute('aria-invalid')}
-    var d=new FormData(f),c=document.getElementById('f-contacto').value.trim();
-    if(/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(c))d.append('_replyto',c);
-    var b=f.querySelector('button');b.disabled=true;msg('Enviando tu mensaje, espera un momento.');
-    fetch('https://formsubmit.co/ajax/contacto@olproducciones.com',{method:'POST',body:d,headers:{'Accept':'application/json'}})
-      .then(function(r){return r.json()})
-      .then(function(j){b.disabled=false;
-        if(j&&(j.success===true||j.success==='true')){msg('Gracias, '+document.getElementById('f-nombre').value.trim()+'. Recibimos tu mensaje. Te responderemos pronto.');f.reset()}
-        else{msg('No se pudo enviar el mensaje. Intenta de nuevo en un momento o escríbenos a contacto@olproducciones.com.')}})
-      .catch(function(){b.disabled=false;msg('No se pudo enviar el mensaje. Revisa tu internet e intenta de nuevo, o escríbenos a contacto@olproducciones.com.')});
+    var c=document.getElementById('f-contacto').value.trim();
+    if(/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(c)){var r=f.querySelector('input[name=_replyto]');if(!r){r=document.createElement('input');r.type='hidden';r.name='_replyto';f.appendChild(r)}r.value=c}
+    f.querySelector('button').disabled=true;msg('Enviando tu mensaje, espera un momento.');
+    setTimeout(function(){HTMLFormElement.prototype.submit.call(f)},300);
   });
 })();
 </script>
