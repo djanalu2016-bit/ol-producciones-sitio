@@ -158,6 +158,7 @@ document.querySelectorAll('audio').forEach(function(a){
       v.textContent=(p===100&&n===1?'Volumen 100%, máximo':p===0?'Volumen 0%, silencio':'Volumen '+p+'%');
     })});
   }
+  a.addEventListener('play',function(){document.querySelectorAll('audio').forEach(function(o){if(o!==a&&!o.paused)o.pause()})});
   a.addEventListener('playing',function(){
     if(a.buffered.length){var e=a.buffered.end(a.buffered.length-1);if(e-a.currentTime>1.5){try{a.currentTime=e-0.4}catch(x){}}}
   });
