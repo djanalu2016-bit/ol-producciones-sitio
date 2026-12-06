@@ -13,6 +13,7 @@ a,button{font-size:1.25rem}
 a.btn{display:block;background:#0b3d91;color:#fff;padding:1rem;margin:.75rem 0;border-radius:.5rem;text-decoration:none}
 a:focus,a.btn:focus,audio:focus{outline:4px solid #f5a623;outline-offset:2px}
 .vol{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.5rem 0}.vol button{min-height:3rem;padding:.5rem 1rem;background:#fff;color:#0b3d91;border:3px solid #0b3d91;border-radius:.5rem;font-weight:700;cursor:pointer}.vol button:focus{outline:4px solid #f5a623;outline-offset:2px}.volv{font-size:1.1rem}
+#form-contrata input[type=text],#form-contrata select,#form-contrata textarea{width:100%;box-sizing:border-box;font-size:1.25rem;padding:.6rem;border:2px solid #444;border-radius:.4rem;font-family:inherit}#form-contrata input:focus,#form-contrata select:focus,#form-contrata textarea:focus{outline:4px solid #f5a623;outline-offset:2px}.enviar{min-height:3.25rem;padding:.6rem 1.5rem;background:#0b3d91;color:#fff;border:3px solid #0b3d91;border-radius:.5rem;font-weight:700;cursor:pointer}.enviar:focus{outline:4px solid #f5a623;outline-offset:2px}
 .skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem}
 </style>
 </head>
@@ -132,6 +133,31 @@ a:focus,a.btn:focus,audio:focus{outline:4px solid #f5a623;outline-offset:2px}
 <p>Servicio de DJ y animación para tus fiestas, desde $150. Escríbenos para preguntar por tu evento.</p>
 <p><a href="mailto:contacto@olproducciones.com?subject=Servicios%20de%20DJ">Pedir información de servicios de DJ por correo</a></p>
 </section>
+<section aria-labelledby="contrata">
+<h2 id="contrata">Contrata nuestros servicios</h2>
+<p>Llena este formulario y te respondemos. Los campos con asterisco son obligatorios.</p>
+<div id="form-estado" role="status" aria-live="polite" tabindex="-1" style="margin:.5rem 0;font-weight:700"></div>
+<form id="form-contrata" action="https://formsubmit.co/contacto@olproducciones.com" method="POST" novalidate>
+<p><label for="f-nombre">Nombre *</label><br><input id="f-nombre" name="Nombre" type="text" autocomplete="name" required aria-required="true"></p>
+<p><label for="f-contacto">Correo o teléfono *</label><br><input id="f-contacto" name="Correo o telefono" type="text" autocomplete="email" required aria-required="true"></p>
+<p><label for="f-servicio">Servicio *</label><br><select id="f-servicio" name="Servicio" required aria-required="true">
+<option value="">Elige un servicio</option>
+<option>Publicidad en la radio</option>
+<option>Grabación y edición de spot publicitario</option>
+<option>Producciones musicales</option>
+<option>Servicio de DJ</option>
+<option>Planes de stream</option>
+<option>Otro</option>
+</select></p>
+<p><label for="f-mensaje">Mensaje *</label><br><textarea id="f-mensaje" name="Mensaje" rows="6" required aria-required="true"></textarea></p>
+<input type="hidden" name="_subject" value="Contrata nuestros servicios (sitio olproducciones.com)">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://olproducciones.com/?enviado=1#contrata">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button type="submit" class="enviar">Enviar mensaje</button>
+</form>
+</section>
 <section aria-labelledby="apps">
 <h2 id="apps">Aplicaciones</h2>
 <p>Ol Producciones para Android: la radio con nuestras emisoras en tu teléfono, hecha para usarse con TalkBack.</p>
@@ -163,6 +189,30 @@ document.querySelectorAll('audio').forEach(function(a){
     if(a.buffered.length){var e=a.buffered.end(a.buffered.length-1);if(e-a.currentTime>1.5){try{a.currentTime=e-0.4}catch(x){}}}
   });
 });
+</script>
+<script>
+(function(){
+  var f=document.getElementById('form-contrata'),st=document.getElementById('form-estado');
+  if(!f)return;
+  if(/[?&]enviado=1/.test(location.search)){st.textContent='Gracias. Recibimos tu mensaje. Te responderemos pronto.';}
+  function msg(t){st.textContent='';setTimeout(function(){st.textContent=t;st.focus()},50)}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var campos=[['f-nombre','el nombre'],['f-contacto','tu correo o teléfono'],['f-servicio','el servicio'],['f-mensaje','el mensaje']];
+    for(var i=0;i<campos.length;i++){var el=document.getElementById(campos[i][0]);
+      if(!el.value.trim()){msg('Falta '+campos[i][1]+'. Escríbelo para poder enviar.');el.setAttribute('aria-invalid','true');setTimeout(function(x){return function(){x.focus()}}(el),400);return}
+      el.removeAttribute('aria-invalid')}
+    var d=new FormData(f),c=document.getElementById('f-contacto').value.trim();
+    if(/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(c))d.append('_replyto',c);
+    var b=f.querySelector('button');b.disabled=true;msg('Enviando tu mensaje, espera un momento.');
+    fetch('https://formsubmit.co/ajax/contacto@olproducciones.com',{method:'POST',body:d,headers:{'Accept':'application/json'}})
+      .then(function(r){return r.json()})
+      .then(function(j){b.disabled=false;
+        if(j&&(j.success===true||j.success==='true')){msg('Gracias, '+document.getElementById('f-nombre').value.trim()+'. Recibimos tu mensaje. Te responderemos pronto.');f.reset()}
+        else{msg('No se pudo enviar el mensaje. Intenta de nuevo en un momento o escríbenos a contacto@olproducciones.com.')}})
+      .catch(function(){b.disabled=false;msg('No se pudo enviar el mensaje. Revisa tu internet e intenta de nuevo, o escríbenos a contacto@olproducciones.com.')});
+  });
+})();
 </script>
 </body>
 </html>
