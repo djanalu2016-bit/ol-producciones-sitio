@@ -80,7 +80,7 @@ Rubén enviará sugerencias de texto para "Planes de stream". Se publican tal cu
 Todas las que lleguen por su Instinct (vía Main) se aplican y se anotan aquí. Hasta ahora: las descripciones de Límite FM y Onda Digital FM, y el formulario de contratación.
 
 ## Licencia (regla permanente, de Ana)
-- Todo lo de Ol Producciones va con una licencia restrictiva "Todos los derechos reservados", a nombre solo de Ol Producciones (Osvaldo). Nunca abierta (ni MIT ni otra). Texto corto en el archivo `LICENSE` de cada repo (sitio y app). No se usa, copia ni modifica nada sin permiso escrito de Ol Producciones.
+- Todo lo de Ol Producciones va con una licencia restrictiva "Todos los derechos reservados", a nombre de Ol Producciones. Titulares (regla de Ana, 6 dic 2026): Osvaldo Luis Ortiz Martínez y Ana Lucía Núñez Iza, ambos, en nombre de Ol Producciones. Va igual en los términos y la licencia dentro de las apps (Android y Windows), en la app de la nube y en el LICENSE de cada repo. Nunca abierta (ni MIT ni otra). Texto corto en el archivo `LICENSE` de cada repo (sitio y app). No se usa, copia ni modifica nada sin permiso escrito de Ol Producciones.
 - Los repos siguen PÚBLICOS (regla de siempre) y la clave de firma (keystore) nunca va en un repo ni en un zip.
 - Se aplica a toda actualización futura, del sitio y de las apps.
 - Las versiones que ya se hayan publicado o entregado antes con otra licencia (por ejemplo MIT) siguen con esa licencia para quienes ya las recibieron.
@@ -90,6 +90,12 @@ Todas las que lleguen por su Instinct (vía Main) se aplican y se anotan aquí. 
 - Los instaladores son automáticos y no muestran ni piden aceptar términos de licencia (ya están aceptados).
 - La actualización automática sigue activada.
 - Aplica a la app de la nube y a la app de radio (Android y Windows), y a toda versión futura.
+
+## Actualización automática de las apps (regla de Ana, 6 dic 2026)
+- Todas las apps (radio Android, radio Windows y la nube) se actualizan solas, para no tener que mandar instaladores otra vez. Cada release publica: el archivo de versión en el repo público (version.json para Android; version-windows.json para la radio de Windows; version-nube-windows.json para la nube) y el instalador como adjunto de una GitHub Release (con el nombre exacto, sin prefijos como "1-"). El archivo de versión se publica DESPUÉS del instalador, con el SHA-256 del archivo.
+- Radio Windows: busca a los 20 s de abrir y cada 90 minutos, descarga, verifica el SHA-256 y ejecuta el instalador con /actualizar, que no pregunta nada; espera a que la radio se detenga y vuelve a abrir la app.
+- Radio Android: busca al abrir y con una tarea del sistema cada 1 a 1,5 horas, verifica el SHA-256 y usa PackageInstaller. Android no permite una instalación 100 % silenciosa en todos los teléfonos: la primera vez pide permiso de "instalar apps desconocidas" y, según la versión de Android, pide confirmar.
+- Se manda a la gente solo versiones oficiales, nunca de prueba; el instalador de Windows es automático y no muestra términos.
 
 ## Pendiente o para el hosting
 - Cuando el sitio deje de ser estático, mover estos archivos tal cual y mantener las reglas de arriba.
