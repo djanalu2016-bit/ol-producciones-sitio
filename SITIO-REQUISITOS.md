@@ -85,6 +85,12 @@ Todas las que lleguen por su Instinct (vía Main) se aplican y se anotan aquí. 
 - Se aplica a toda actualización futura, del sitio y de las apps.
 - Las versiones que ya se hayan publicado o entregado antes con otra licencia (por ejemplo MIT) siguen con esa licencia para quienes ya las recibieron.
 
+## Reglas para todas las apps (de Ana, 6 dic 2026)
+- Solo se envían versiones oficiales de lanzamiento (release). Nunca versiones de prueba.
+- Los instaladores son automáticos y no muestran ni piden aceptar términos de licencia (ya están aceptados).
+- La actualización automática sigue activada.
+- Aplica a la app de la nube y a la app de radio (Android y Windows), y a toda versión futura.
+
 ## Pendiente o para el hosting
 - Cuando el sitio deje de ser estático, mover estos archivos tal cual y mantener las reglas de arriba.
 - No mover DNS, cuentas ni hosting sin permiso de Ana.
