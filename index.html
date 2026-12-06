@@ -523,7 +523,7 @@ document.querySelectorAll('audio').forEach(function(a){
   // Qué suena ahora (solo de la emisora que está sonando)
   var SIN='Esta emisora no envía el dato de la canción que suena.';
   function limpia(t,n){if(!t)return '';t=String(t).replace(/\s+/g,' ').trim();t=t.replace(/^Int[eé]rprete desconocido\s*-\s*/i,'');
-    var p=t.split(' - ');if(p.length===2&&p[0].trim().toLowerCase()===p[1].trim().toLowerCase())return '';
+    var p=t.split(' - ');if(p.length===2&&p[0].trim().toLowerCase()===p[1].trim().toLowerCase())return p[0].trim();
     if(/^(station offline|offline)$/i.test(t))return '';return t}
   function setNp(a,t){var el=a._np;if(!el)return;var v=t?'Ahora suena: '+t:'';if(a._last!==v){a._last=v;el.textContent=v}}
   function stopNp(a){if(a._timer){clearInterval(a._timer);a._timer=null}if(a._es){a._es.close();a._es=null}if(a._ctl){a._ctl.abort();a._ctl=null}a._last='';if(a._np)a._np.textContent=''}
