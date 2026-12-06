@@ -19,7 +19,7 @@ Nota: GitHub web no deja subir PNG sueltos (error 400), por eso el logo va en SV
 ## Emisoras y orden
 Orden alfabético en español (sin contar tildes) en todas las secciones, EXCEPTO dentro de Onda Digital FM, que mantiene su orden. Regla permanente para toda emisora nueva.
 1. Secciones principales, en este orden: ASHX, Radiocentro Estéreo Digital, Radio Sarape, Región Latina. Radio Sarape (agregada el 6 de diciembre de 2026 por pedido de Ana): Saltillo, Coahuila, México; ahora suena por la API de Azura de su servidor.
-2. Emisoras de Multiradios Ecuador (fuente: https://multyradios.com/, se acredita en el sitio; Radio Perla Guadalajara se omite por pedido de Ana): La Más Querida, La Voz de Crucita, Quiteña Stereo, Radio Cristo del Consuelo, Radio Toquilla Plus, Vanidad Plus. Descripciones cortas en palabras propias, no copiadas.
+2. Emisoras de Multiradios Ecuador (las descripciones se copian tal cual de https://multyradios.com/, incluidos sus errores de ortografía; Ana lo pidió el 6 de diciembre de 2026) (fuente: https://multyradios.com/, se acredita en el sitio; Radio Perla Guadalajara se omite por pedido de Ana): La Más Querida, La Voz de Crucita, Quiteña Stereo, Radio Cristo del Consuelo, Radio Toquilla Plus, Vanidad Plus. Descripciones cortas en palabras propias, no copiadas.
 3. Límite FM: Límite FM Guadalajara, Límite FM Nacional. Descripción (de Rubén, tal cual): "Límite FM, la radio que tú escuchas hoy y siempre. Es una radio de música electrónica."
 4. Onda Digital FM (orden fijo): Nacional, Guadalajara, Costa Rica. Descripción (de Rubén, tal cual): "Onda Digital FM, la radio más digital de la FM. Es una emisora crossover."
 
