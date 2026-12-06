@@ -55,8 +55,17 @@ Enlaces de las transmisiones (verificados el 6 de diciembre de 2026; todos entre
 - Cada servicio tiene un enlace de correo a contacto@olproducciones.com con asunto propio.
 - Aplicaciones: descarga de Ol Producciones para Android (Ol-Producciones.apk, última versión en el repo público ol-producciones-app) y contacto.
 
+## Formulario "Contrata nuestros servicios" (sugerencia de Rubén, aprobada por Ana)
+- Sección antes de Aplicaciones. Campos con etiqueta: Nombre, Correo o teléfono, Servicio (Publicidad en la radio, Grabación y edición de spot publicitario, Producciones musicales, Servicio de DJ, Planes de stream, Otro) y Mensaje. Todos obligatorios, con aria-required. El script avisa en una región aria-live qué campo falta y pone el foco ahí.
+- Envío por correo a contacto@olproducciones.com con FormSubmit (https://formsubmit.co/contacto@olproducciones.com): gratis, sin cuenta ni claves en el repo. Se manda con un POST normal del formulario (no AJAX: el envío AJAX de FormSubmit lo bloquea Cloudflare desde otro dominio). Campos ocultos: _subject, _captcha=false (el captcha de FormSubmit no es accesible), _template=table, _next (vuelve al sitio con ?enviado=1#contrata, donde se anuncia "Gracias. Recibimos tu mensaje. Te responderemos pronto.") y _honey (anti spam). Si el contacto es un correo, se agrega _replyto.
+- FormSubmit necesita una activación única: en el primer envío manda un correo a contacto@olproducciones.com con un enlace "Activate Form". Hasta que se haga clic, los envíos quedan retenidos y se entregan después. Quien lea ese buzón debe hacer clic. Después FormSubmit manda un código aleatorio que se puede poner en lugar del correo en la URL del formulario, para no mostrar el correo.
+- En un hosting propio, esto se puede cambiar por envío directo desde el servidor al mismo correo, con los mismos campos y mensajes.
+
+## Planes de stream (pendiente)
+Rubén enviará sugerencias de texto para "Planes de stream". Se publican tal cual las dé (autorizado por Ana) y se anotan aquí. Hoy dice: sin precio publicado, escribe para información.
+
 ## Sugerencias de Rubén
-Todas las que lleguen por su Instinct (vía Main) se aplican y se anotan aquí. Hasta ahora: las descripciones de Límite FM y Onda Digital FM.
+Todas las que lleguen por su Instinct (vía Main) se aplican y se anotan aquí. Hasta ahora: las descripciones de Límite FM y Onda Digital FM, y el formulario de contratación.
 
 ## Pendiente o para el hosting
 - Cuando el sitio deje de ser estático, mover estos archivos tal cual y mantener las reglas de arriba.
