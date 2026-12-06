@@ -7,6 +7,7 @@ Sitio actual: estático, en GitHub Pages. Repo público: djanalu2016-bit/ol-prod
 - ol-producciones-logo.svg: el logo (PNG de 900x259 dentro de un SVG). El original en PNG de 2207x635 con fondo transparente lo tiene Ana (Ol-Producciones-logo-slogan.png).
 - favicon.svg: ícono de la pestaña (círculo del logo).
 - CNAME: olproducciones.com (lo crea GitHub).
+- LICENSE: "Todos los derechos reservados", Ol Producciones (ver Licencia).
 Nota: GitHub web no deja subir PNG sueltos (error 400), por eso el logo va en SVG. En un hosting propio se puede usar el PNG directo.
 
 ## Reglas de marca y texto
@@ -69,6 +70,7 @@ Enlaces de las transmisiones (verificados el 6 de diciembre de 2026; todos entre
   - Zeno (EventSource, se actualiza solo): Radiocentro Estéreo Digital (z3h4kaa6n98uv) y Radio Cristo del Consuelo (qxhr822pq7zuv), vía https://api.zeno.fm/mounts/metadata/subscribe/<id>.
   - Metadatos ICY dentro del stream (se lee cada 20 s con una conexión corta): La Voz de Crucita (metaint 16000). Esta emisora manda textos poco útiles (por ejemplo un nombre de archivo).
   - Sin dato accesible desde el navegador: La Más Querida, Quiteña Stereo, Vanidad Plus, Radio Toquilla Plus (servidores Shoutcast detrás de un proxy que no permite leer los metadatos desde otro sitio) y Región Latina (servidor propio sin CORS). En un hosting propio con servidor se podrían leer del lado del servidor (ICY) y mostrarlos.
+- Si el artista y la canción son el mismo texto (por ejemplo "Vatos Regios - Vatos regios"), se muestra una sola vez: "Ahora suena: Vatos Regios" (regla de Ana, 6 dic 2026).
 - Cualquier emisora nueva: agregar su fuente de "ahora suena" si existe (atributo data-np del audio: azura:URL, zeno:ID o icy:URL|metaint) y sus dos formularios.
 
 ## Planes de stream (pendiente)
@@ -76,6 +78,12 @@ Rubén enviará sugerencias de texto para "Planes de stream". Se publican tal cu
 
 ## Sugerencias de Rubén
 Todas las que lleguen por su Instinct (vía Main) se aplican y se anotan aquí. Hasta ahora: las descripciones de Límite FM y Onda Digital FM, y el formulario de contratación.
+
+## Licencia (regla permanente, de Ana)
+- Todo lo de Ol Producciones va con una licencia restrictiva "Todos los derechos reservados", a nombre solo de Ol Producciones (Osvaldo). Nunca abierta (ni MIT ni otra). Texto corto en el archivo `LICENSE` de cada repo (sitio y app). No se usa, copia ni modifica nada sin permiso escrito de Ol Producciones.
+- Los repos siguen PÚBLICOS (regla de siempre) y la clave de firma (keystore) nunca va en un repo ni en un zip.
+- Se aplica a toda actualización futura, del sitio y de las apps.
+- Las versiones que ya se hayan publicado o entregado antes con otra licencia (por ejemplo MIT) siguen con esa licencia para quienes ya las recibieron.
 
 ## Pendiente o para el hosting
 - Cuando el sitio deje de ser estático, mover estos archivos tal cual y mantener las reglas de arriba.
