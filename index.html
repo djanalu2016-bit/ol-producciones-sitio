@@ -12,6 +12,7 @@ h1{font-size:2rem}h2{font-size:1.5rem}h3{font-size:1.3rem}
 a,button{font-size:1.25rem}
 a.btn{display:block;background:#0b3d91;color:#fff;padding:1rem;margin:.75rem 0;border-radius:.5rem;text-decoration:none}
 a:focus,a.btn:focus,audio:focus{outline:4px solid #f5a623;outline-offset:2px}
+.vol{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.5rem 0}.vol button{min-height:3rem;padding:.5rem 1rem;background:#fff;color:#0b3d91;border:3px solid #0b3d91;border-radius:.5rem;font-weight:700;cursor:pointer}.vol button:focus{outline:4px solid #f5a623;outline-offset:2px}.volv{font-size:1.1rem}
 .skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem}
 </style>
 </head>
@@ -27,18 +28,21 @@ a:focus,a.btn:focus,audio:focus{outline:4px solid #f5a623;outline-offset:2px}
 <h2 id="ashx">ASHX</h2>
 <p>ASHX, tu eterna compañía. Una radio en línea para acompañarte cuando quieras. Presiona reproducir y escucha.</p>
 <audio controls preload="none" aria-label="Reproductor de ASHX" src="https://s1.jcbroadcast.org/listen/ashx/radio.mp3"></audio>
+<div class="vol" role="group" aria-label="Volumen de ASHX"><button type="button" data-vol="1" aria-label="Subir volumen de ASHX">Subir volumen</button><button type="button" data-vol="-1" aria-label="Bajar volumen de ASHX">Bajar volumen</button><span class="volv" role="status" aria-live="polite">Volumen 100%</span></div>
 <a class="btn" href="https://s1.jcbroadcast.org/listen/ashx/radio.mp3">Abrir la transmisión de ASHX directamente</a>
 </section>
 <section aria-labelledby="rc">
 <h2 id="rc">Radiocentro Estéreo Digital</h2>
 <p>Radiocentro Estéreo Digital: una radio en línea para acompañarte. Presiona reproducir y escucha.</p>
 <audio controls preload="none" aria-label="Reproductor de Radiocentro Estéreo Digital" src="https://stream.zeno.fm/z3h4kaa6n98uv"></audio>
+<div class="vol" role="group" aria-label="Volumen de Radiocentro Estéreo Digital"><button type="button" data-vol="1" aria-label="Subir volumen de Radiocentro Estéreo Digital">Subir volumen</button><button type="button" data-vol="-1" aria-label="Bajar volumen de Radiocentro Estéreo Digital">Bajar volumen</button><span class="volv" role="status" aria-live="polite">Volumen 100%</span></div>
 <a class="btn" href="https://stream.zeno.fm/z3h4kaa6n98uv">Abrir la transmisión de Radiocentro Estéreo Digital directamente</a>
 </section>
 <section aria-labelledby="rl">
 <h2 id="rl">Región Latina</h2>
 <p>Región Latina: la variación es el sabor. Una radio en línea para escuchar cuando quieras. Presiona reproducir y escucha.</p>
 <audio controls preload="none" aria-label="Reproductor de Región Latina" src="https://jcbroadcast.org:8000/regionlatina"></audio>
+<div class="vol" role="group" aria-label="Volumen de Región Latina"><button type="button" data-vol="1" aria-label="Subir volumen de Región Latina">Subir volumen</button><button type="button" data-vol="-1" aria-label="Bajar volumen de Región Latina">Bajar volumen</button><span class="volv" role="status" aria-live="polite">Volumen 100%</span></div>
 <a class="btn" href="https://jcbroadcast.org:8000/regionlatina">Abrir la transmisión de Región Latina directamente</a>
 </section>
 <section aria-labelledby="mre">
@@ -47,26 +51,32 @@ a:focus,a.btn:focus,audio:focus{outline:4px solid #f5a623;outline-offset:2px}
 <h3 id="mq">La Más Querida</h3>
 <p>Radio ecuatoriana en línea con música, entretenimiento y compañía todo el día. Variada y cercana.</p>
 <audio controls preload="none" aria-label="Reproductor de La Más Querida" src="https://streamtotal.net/proxy/querida/stream"></audio>
+<div class="vol" role="group" aria-label="Volumen de La Más Querida"><button type="button" data-vol="1" aria-label="Subir volumen de La Más Querida">Subir volumen</button><button type="button" data-vol="-1" aria-label="Bajar volumen de La Más Querida">Bajar volumen</button><span class="volv" role="status" aria-live="polite">Volumen 100%</span></div>
 <a class="btn" href="https://streamtotal.net/proxy/querida/stream">Abrir la transmisión de La Más Querida directamente</a>
 <h3 id="vc">La Voz de Crucita</h3>
 <p>Radio para toda la familia, hecha por personas con discapacidad visual. Da a conocer la cultura de Crucita, en Manabí.</p>
 <audio controls preload="none" aria-label="Reproductor de La Voz de Crucita" src="https://stream2.mcvhost.com/lavozdecrucita/"></audio>
+<div class="vol" role="group" aria-label="Volumen de La Voz de Crucita"><button type="button" data-vol="1" aria-label="Subir volumen de La Voz de Crucita">Subir volumen</button><button type="button" data-vol="-1" aria-label="Bajar volumen de La Voz de Crucita">Bajar volumen</button><span class="volv" role="status" aria-live="polite">Volumen 100%</span></div>
 <a class="btn" href="https://stream2.mcvhost.com/lavozdecrucita/">Abrir la transmisión de La Voz de Crucita directamente</a>
 <h3 id="qs">Quiteña Stereo</h3>
 <p>Radio en línea desde Quito que busca mantener viva la radio tradicional del Ecuador.</p>
 <audio controls preload="none" aria-label="Reproductor de Quiteña Stereo" src="https://streamtotal.net/proxy/wilson/stream"></audio>
+<div class="vol" role="group" aria-label="Volumen de Quiteña Stereo"><button type="button" data-vol="1" aria-label="Subir volumen de Quiteña Stereo">Subir volumen</button><button type="button" data-vol="-1" aria-label="Bajar volumen de Quiteña Stereo">Bajar volumen</button><span class="volv" role="status" aria-live="polite">Volumen 100%</span></div>
 <a class="btn" href="https://streamtotal.net/proxy/wilson/stream">Abrir la transmisión de Quiteña Stereo directamente</a>
 <h3 id="cc">Radio Cristo del Consuelo</h3>
 <p>Emisora de contenido religioso, parte de Multiradios Ecuador.</p>
 <audio controls preload="none" aria-label="Reproductor de Radio Cristo del Consuelo" src="https://stream.zeno.fm/qxhr822pq7zuv"></audio>
+<div class="vol" role="group" aria-label="Volumen de Radio Cristo del Consuelo"><button type="button" data-vol="1" aria-label="Subir volumen de Radio Cristo del Consuelo">Subir volumen</button><button type="button" data-vol="-1" aria-label="Bajar volumen de Radio Cristo del Consuelo">Bajar volumen</button><span class="volv" role="status" aria-live="polite">Volumen 100%</span></div>
 <a class="btn" href="https://stream.zeno.fm/qxhr822pq7zuv">Abrir la transmisión de Radio Cristo del Consuelo directamente</a>
 <h3 id="tp">Radio Toquilla Plus</h3>
 <p>Desde Malchinguí, música variada, éxitos de ayer y de hoy y ritmos latinos, con identidad andina.</p>
 <audio controls preload="none" aria-label="Reproductor de Radio Toquilla Plus" src="https://one.cloudstreaming.eu/proxy/radiomalchingui/stream"></audio>
+<div class="vol" role="group" aria-label="Volumen de Radio Toquilla Plus"><button type="button" data-vol="1" aria-label="Subir volumen de Radio Toquilla Plus">Subir volumen</button><button type="button" data-vol="-1" aria-label="Bajar volumen de Radio Toquilla Plus">Bajar volumen</button><span class="volv" role="status" aria-live="polite">Volumen 100%</span></div>
 <a class="btn" href="https://one.cloudstreaming.eu/proxy/radiomalchingui/stream">Abrir la transmisión de Radio Toquilla Plus directamente</a>
 <h3 id="vp">Vanidad Plus</h3>
 <p>Música romántica y variada, con programación las 24 horas.</p>
 <audio controls preload="none" aria-label="Reproductor de Vanidad Plus" src="https://one.cloudstreaming.eu/proxy/vanidadfm/stream"></audio>
+<div class="vol" role="group" aria-label="Volumen de Vanidad Plus"><button type="button" data-vol="1" aria-label="Subir volumen de Vanidad Plus">Subir volumen</button><button type="button" data-vol="-1" aria-label="Bajar volumen de Vanidad Plus">Bajar volumen</button><span class="volv" role="status" aria-live="polite">Volumen 100%</span></div>
 <a class="btn" href="https://one.cloudstreaming.eu/proxy/vanidadfm/stream">Abrir la transmisión de Vanidad Plus directamente</a>
 </section>
 <section aria-labelledby="lf">
@@ -74,9 +84,11 @@ a:focus,a.btn:focus,audio:focus{outline:4px solid #f5a623;outline-offset:2px}
 <p>Límite FM, la radio que tú escuchas hoy y siempre. Es una radio de música electrónica.</p>
 <h3 id="lfg">Límite FM Guadalajara</h3>
 <audio controls preload="none" aria-label="Reproductor de Límite FM Guadalajara" src="https://radio.serviciosderadio.com/listen/limite_fm_guadalajara/radio.mp3"></audio>
+<div class="vol" role="group" aria-label="Volumen de Límite FM Guadalajara"><button type="button" data-vol="1" aria-label="Subir volumen de Límite FM Guadalajara">Subir volumen</button><button type="button" data-vol="-1" aria-label="Bajar volumen de Límite FM Guadalajara">Bajar volumen</button><span class="volv" role="status" aria-live="polite">Volumen 100%</span></div>
 <a class="btn" href="https://radio.serviciosderadio.com/listen/limite_fm_guadalajara/radio.mp3">Abrir la transmisión de Límite FM Guadalajara directamente</a>
 <h3 id="lfn">Límite FM Nacional</h3>
 <audio controls preload="none" aria-label="Reproductor de Límite FM Nacional" src="https://radio.serviciosderadio.com/listen/limite_fm/radio.mp3"></audio>
+<div class="vol" role="group" aria-label="Volumen de Límite FM Nacional"><button type="button" data-vol="1" aria-label="Subir volumen de Límite FM Nacional">Subir volumen</button><button type="button" data-vol="-1" aria-label="Bajar volumen de Límite FM Nacional">Bajar volumen</button><span class="volv" role="status" aria-live="polite">Volumen 100%</span></div>
 <a class="btn" href="https://radio.serviciosderadio.com/listen/limite_fm/radio.mp3">Abrir la transmisión de Límite FM Nacional directamente</a>
 </section>
 <section aria-labelledby="odl">
@@ -84,12 +96,15 @@ a:focus,a.btn:focus,audio:focus{outline:4px solid #f5a623;outline-offset:2px}
 <p>Onda Digital FM, la radio más digital de la FM. Es una emisora crossover.</p>
 <h3 id="odn">Onda Digital FM Nacional</h3>
 <audio controls preload="none" aria-label="Reproductor de Onda Digital FM Nacional" src="https://radio.serviciosderadio.com/listen/onda_digital_fm/radio.mp3"></audio>
+<div class="vol" role="group" aria-label="Volumen de Onda Digital FM Nacional"><button type="button" data-vol="1" aria-label="Subir volumen de Onda Digital FM Nacional">Subir volumen</button><button type="button" data-vol="-1" aria-label="Bajar volumen de Onda Digital FM Nacional">Bajar volumen</button><span class="volv" role="status" aria-live="polite">Volumen 100%</span></div>
 <a class="btn" href="https://radio.serviciosderadio.com/listen/onda_digital_fm/radio.mp3">Abrir la transmisión de Onda Digital FM Nacional directamente</a>
 <h3 id="odg">Onda Digital FM Guadalajara</h3>
 <audio controls preload="none" aria-label="Reproductor de Onda Digital FM Guadalajara" src="https://radio.serviciosderadio.com/listen/onda_digital_fm_guadalajara/radio.mp3"></audio>
+<div class="vol" role="group" aria-label="Volumen de Onda Digital FM Guadalajara"><button type="button" data-vol="1" aria-label="Subir volumen de Onda Digital FM Guadalajara">Subir volumen</button><button type="button" data-vol="-1" aria-label="Bajar volumen de Onda Digital FM Guadalajara">Bajar volumen</button><span class="volv" role="status" aria-live="polite">Volumen 100%</span></div>
 <a class="btn" href="https://radio.serviciosderadio.com/listen/onda_digital_fm_guadalajara/radio.mp3">Abrir la transmisión de Onda Digital FM Guadalajara directamente</a>
 <h3 id="odc">Onda Digital FM Costa Rica</h3>
 <audio controls preload="none" aria-label="Reproductor de Onda Digital FM Costa Rica" src="https://radio.serviciosderadio.com/listen/onda_digital_fm_costa_rica/radio.aac"></audio>
+<div class="vol" role="group" aria-label="Volumen de Onda Digital FM Costa Rica"><button type="button" data-vol="1" aria-label="Subir volumen de Onda Digital FM Costa Rica">Subir volumen</button><button type="button" data-vol="-1" aria-label="Bajar volumen de Onda Digital FM Costa Rica">Bajar volumen</button><span class="volv" role="status" aria-live="polite">Volumen 100%</span></div>
 <a class="btn" href="https://radio.serviciosderadio.com/listen/onda_digital_fm_costa_rica/radio.aac">Abrir la transmisión de Onda Digital FM Costa Rica directamente</a>
 </section>
 <section aria-labelledby="planes">
@@ -129,5 +144,24 @@ a:focus,a.btn:focus,audio:focus{outline:4px solid #f5a623;outline-offset:2px}
 </section>
 </main>
 <footer><p>© Ol Producciones</p></footer>
+<script>
+document.querySelectorAll('audio').forEach(function(a){
+  var warm=function(){if(a.preload!=='auto'){a.preload='auto';a.load()}};
+  ['pointerdown','touchstart','mouseover','focus'].forEach(function(e){a.addEventListener(e,warm,{once:true,passive:true})});
+  var g=a.nextElementSibling&&a.nextElementSibling.classList.contains('vol')?a.nextElementSibling:null;
+  if(g){g.addEventListener('pointerenter',warm,{once:true});g.addEventListener('focusin',warm,{once:true});
+    var v=g.querySelector('.volv');
+    g.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){
+      var n=Math.round((a.volume+parseInt(b.getAttribute('data-vol'),10)*0.1)*10)/10;
+      n=Math.max(0,Math.min(1,n));a.volume=n;
+      var p=Math.round(a.volume*100);
+      v.textContent=(p===100&&n===1?'Volumen 100%, máximo':p===0?'Volumen 0%, silencio':'Volumen '+p+'%');
+    })});
+  }
+  a.addEventListener('playing',function(){
+    if(a.buffered.length){var e=a.buffered.end(a.buffered.length-1);if(e-a.currentTime>1.5){try{a.currentTime=e-0.4}catch(x){}}}
+  });
+});
+</script>
 </body>
 </html>
