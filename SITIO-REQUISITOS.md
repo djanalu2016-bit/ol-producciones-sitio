@@ -61,6 +61,16 @@ Enlaces de las transmisiones (verificados el 6 de diciembre de 2026; todos entre
 - FormSubmit necesita una activación única: en el primer envío manda un correo a contacto@olproducciones.com con un enlace "Activate Form". Hasta que se haga clic, los envíos quedan retenidos y se entregan después. Quien lea ese buzón debe hacer clic. Después FormSubmit manda un código aleatorio que se puede poner en lugar del correo en la URL del formulario, para no mostrar el correo.
 - En un hosting propio, esto se puede cambiar por envío directo desde el servidor al mismo correo, con los mismos campos y mensajes.
 
+## Pedir canción, mensajes y "Ahora suena" (por emisora)
+- Cada reproductor tiene debajo dos bloques desplegables (details/summary): "Pedir una canción en X" (Tu nombre *, Canción *, Artista, Dedicatoria opcional) y "Enviar un mensaje a X" (Tu nombre opcional, Tu mensaje *). Mismo mecanismo que el formulario de servicios (FormSubmit, POST normal, sin captcha, honeypot). Campos ocultos: Emisora (nombre de la emisora), Tipo, _subject ("Pedido de canción en X" / "Mensaje de oyente para X"), _next (vuelve a ?ok=<id>#<id>, abre el bloque y anuncia "Gracias. Recibimos tu pedido de canción / mensaje."). Validación con aviso aria-live y foco en el campo que falta. La activación de FormSubmit del correo contacto@ es la misma de arriba y es necesaria para que lleguen.
+- "Ahora suena": línea con aria-live="polite" debajo del volumen, "Ahora suena: artista - canción". Solo se consulta la emisora que está sonando y se borra al pausar. Se actualiza solo cuando cambia el texto. Si el dato es "pausa", vacío o el nombre de la emisora repetido, no se muestra como canción; si la emisora no da el dato, dice "Esta emisora no envía el dato de la canción que suena."
+- Fuentes del dato por emisora (verificadas en vivo el 6 de diciembre de 2026):
+  - AzuraCast (API pública con CORS, se consulta cada 15 s): ASHX (https://s1.jcbroadcast.org/api/nowplaying/ashx); Límite FM Nacional, Límite FM Guadalajara, Onda Digital FM Nacional, Guadalajara y Costa Rica (https://radio.serviciosderadio.com/api/nowplaying/<codigo>: limite_fm, limite_fm_guadalajara, onda_digital_fm, onda_digital_fm_guadalajara, onda_digital_fm_costa_rica).
+  - Zeno (EventSource, se actualiza solo): Radiocentro Estéreo Digital (z3h4kaa6n98uv) y Radio Cristo del Consuelo (qxhr822pq7zuv), vía https://api.zeno.fm/mounts/metadata/subscribe/<id>.
+  - Metadatos ICY dentro del stream (se lee cada 20 s con una conexión corta): La Voz de Crucita (metaint 16000). Esta emisora manda textos poco útiles (por ejemplo un nombre de archivo).
+  - Sin dato accesible desde el navegador: La Más Querida, Quiteña Stereo, Vanidad Plus, Radio Toquilla Plus (servidores Shoutcast detrás de un proxy que no permite leer los metadatos desde otro sitio) y Región Latina (servidor propio sin CORS). En un hosting propio con servidor se podrían leer del lado del servidor (ICY) y mostrarlos.
+- Cualquier emisora nueva: agregar su fuente de "ahora suena" si existe (atributo data-np del audio: azura:URL, zeno:ID o icy:URL|metaint) y sus dos formularios.
+
 ## Planes de stream (pendiente)
 Rubén enviará sugerencias de texto para "Planes de stream". Se publican tal cual las dé (autorizado por Ana) y se anotan aquí. Hoy dice: sin precio publicado, escribe para información.
 
