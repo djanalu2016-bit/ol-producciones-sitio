@@ -27,6 +27,7 @@ Enlaces de las transmisiones (verificados el 6 de diciembre de 2026; todos entre
 - ASHX: https://s1.jcbroadcast.org/listen/ashx/radio.mp3
 - Radiocentro Estéreo Digital: https://stream.zeno.fm/z3h4kaa6n98uv
 - Logo de Radio Sarape (JPG de 300 px incrustado en index.html, enviado por Ana el 7 de diciembre de 2026): va en la portada (bajo el logo principal, enlazado a su sección) y debajo del título de su sección, con texto alternativo descriptivo.
+- Logo de Región Latina (JPG de 360 px recortado del logo cuadrado que Ana envió el 17 de julio de 2026; mezcladora, micrófono y lema "la variación es el sabor"; sin referencia a ningún país): va en la portada y bajo el título de su sección, con texto alternativo.
 - Radio Sarape: https://radio1.serviciosderadio.com/listen/radiosarape/radio.mp3 (MP3 192 kbps, verificado)
 - Radio Tuya: https://radiotuya.net/envivo/ (MP3 192 kbps, verificado; /envivo sin barra final redirige a /envivo/)
 - Región Latina: https://jcbroadcast.org:8000/regionlatina
