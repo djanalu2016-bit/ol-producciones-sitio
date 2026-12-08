@@ -81,7 +81,7 @@ Enlaces de las transmisiones (verificados el 6 de diciembre de 2026; todos entre
 Rubén enviará sugerencias de texto para "Planes de stream". Se publican tal cual las dé (autorizado por Ana) y se anotan aquí. Hoy dice: sin precio publicado, escribe para información.
 
 ## Sugerencias de Rubén
-Todas las que lleguen por su Instinct (vía Main) se aplican y se anotan aquí. Hasta ahora: las descripciones de Límite FM y Onda Digital FM, y el formulario de contratación.
+Todas las que lleguen por su asistente (vía Main) se aplican y se anotan aquí. Hasta ahora: las descripciones de Límite FM y Onda Digital FM, y el formulario de contratación.
 
 ## Licencia (regla permanente, de Ana)
 - Todo lo de Ol Producciones va con una licencia restrictiva "Todos los derechos reservados", a nombre de Ol Producciones. Titulares (regla de Ana, 6 dic 2026): Osvaldo Luis Ortiz Martínez y Ana Lucía Núñez Iza, ambos, en nombre de Ol Producciones. Va igual en los términos y la licencia dentro de las apps (Android y Windows), en la app de la nube y en el LICENSE de cada repo. Nunca abierta (ni MIT ni otra). Texto corto en el archivo `LICENSE` de cada repo (sitio y app). No se usa, copia ni modifica nada sin permiso escrito de Ol Producciones.
