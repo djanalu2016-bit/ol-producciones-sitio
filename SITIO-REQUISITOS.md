@@ -1,12 +1,12 @@
 # Sitio de Ol Producciones: cambios y requisitos para reconstruirlo
 
-Sitio actual: estático, en GitHub Pages. Repo público: djanalu2016-bit/ol-producciones-sitio. Dominio: olproducciones.com (DNS apuntando a GitHub Pages, HTTPS activado). Cuando el hosting propio esté activo se reconstruye tal cual desde estos archivos. No hay claves ni contraseñas en este repo.
+Sitio actual: estático, en GitHub Pages. Repo público: djanalu2016-bit/ol-producciones-sitio. Dominio: pagina.olproducciones.com (CNAME a GitHub Pages, HTTPS activado). Desde el 9 de diciembre de 2026 la raíz olproducciones.com apunta al VPS de AzuraCast (168.235.88.243). Cuando el hosting propio esté activo se reconstruye tal cual desde estos archivos. No hay claves ni contraseñas en este repo.
 
 ## Archivos del repo
 - index.html: toda la página (HTML, CSS y un script al final).
 - ol-producciones-logo.svg: el logo (PNG de 900x259 dentro de un SVG). El original en PNG de 2207x635 con fondo transparente lo tiene Ana (Ol-Producciones-logo-slogan.png).
 - favicon.svg: ícono de la pestaña (círculo del logo).
-- CNAME: olproducciones.com (lo crea GitHub).
+- CNAME: pagina.olproducciones.com (lo crea GitHub).
 - LICENSE: "Todos los derechos reservados", Ol Producciones (ver Licencia).
 Nota: GitHub web no deja subir PNG sueltos (error 400), por eso el logo va en SVG. En un hosting propio se puede usar el PNG directo.
 
