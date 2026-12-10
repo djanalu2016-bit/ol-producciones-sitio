@@ -52,7 +52,7 @@ Enlaces de las transmisiones (verificados el 6 de diciembre de 2026; todos entre
 - Regla para toda emisora nueva: mismo reproductor, volumen y pausa de las demás; se inserta en orden alfabético (salvo dentro de Onda Digital FM).
 
 ## Servicios y precios (finales, de Ana)
-- Planes de stream: sin precio publicado, pedir información por correo.
+- Planes de stream (publicados el 10 de diciembre de 2026, texto de Rubén): Inicio $5 al mes (hasta 200 oyentes simultáneos, audio hasta 128 kbps, 5 GB de AutoDJ), Crecimiento $9 al mes (hasta 500 oyentes, hasta 192 kbps, 15 GB), Profesional $15 al mes (hasta 1.000 oyentes, hasta 320 kbps, 30 GB). Los tres incluyen emisión en directo, AutoDJ, estadísticas de audiencia y reproductor para insertar en la web.
 - Publicidad en nuestras radios: $90 al mes.
 - Grabación y edición de spot publicitario: $50 por el trabajo completo, se paga aparte de la publicidad en la radio.
 - Producciones musicales: $100.
@@ -77,8 +77,13 @@ Enlaces de las transmisiones (verificados el 6 de diciembre de 2026; todos entre
 - Si el artista y la canción son el mismo texto (por ejemplo "Vatos Regios - Vatos regios"), se muestra una sola vez: "Ahora suena: Vatos Regios" (regla de Ana, 6 dic 2026).
 - Cualquier emisora nueva: agregar su fuente de "ahora suena" si existe (atributo data-np del audio: azura:URL, zeno:ID o icy:URL|metaint) y sus dos formularios.
 
-## Planes de stream (pendiente)
-Rubén enviará sugerencias de texto para "Planes de stream". Se publican tal cual las dé (autorizado por Ana) y se anotan aquí. Hoy dice: sin precio publicado, escribe para información.
+## Planes de stream
+Publicados el 10 de diciembre de 2026 con el texto que propuso Rubén por su asistente (recibido el 10 de diciembre a las 04:57). Ana autorizó publicar lo que proponga Rubén sin volver a preguntarle (nota de voz en Telegram, 10 de diciembre, 12:10). Se publica tal cual, sin agregar condiciones.
+- Inicio, $5 al mes: hasta 200 oyentes al mismo tiempo, audio de hasta 128 kilobits por segundo, 5 GB para AutoDJ.
+- Crecimiento, $9 al mes: hasta 500 oyentes al mismo tiempo, audio de hasta 192 kilobits por segundo, 15 GB para AutoDJ.
+- Profesional, $15 al mes: hasta 1.000 oyentes al mismo tiempo, audio de hasta 320 kilobits por segundo, 30 GB para AutoDJ.
+- Los tres incluyen emisión en directo, AutoDJ, estadísticas de audiencia y reproductor para insertar en la web.
+Pendiente de confirmar con Rubén antes de dar por cerrado el texto: en qué plataforma se prestan, si la capacidad de oyentes es real y garantizada, si los precios incluyen impuestos y qué soporte se da. Mientras no esté confirmado, no se agregan al sitio promesas de soporte, disponibilidad ni impuestos.
 
 ## Sugerencias de Rubén
 Todas las que lleguen por su asistente (vía Main) se aplican y se anotan aquí. Hasta ahora: las descripciones de Límite FM y Onda Digital FM, y el formulario de contratación.
