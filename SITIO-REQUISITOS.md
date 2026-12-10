@@ -77,14 +77,9 @@ Enlaces de las transmisiones (verificados el 6 de diciembre de 2026; todos entre
 - Si el artista y la canción son el mismo texto (por ejemplo "Vatos Regios - Vatos regios"), se muestra una sola vez: "Ahora suena: Vatos Regios" (regla de Ana, 6 dic 2026).
 - Cualquier emisora nueva: agregar su fuente de "ahora suena" si existe (atributo data-np del audio: azura:URL, zeno:ID o icy:URL|metaint) y sus dos formularios.
 
-## Planes de stream (en borrador, sin publicar)
-Texto que propuso Rubén por su asistente (recibido el 10 de diciembre de 2026 a las 04:57). Se publicó unos minutos ese mismo día y se retiró: no va al sitio hasta confirmar las condiciones. Se conserva aquí solo como borrador.
-- Inicio, $5 al mes: hasta 200 oyentes al mismo tiempo, audio de hasta 128 kilobits por segundo, 5 GB para AutoDJ.
-- Crecimiento, $9 al mes: hasta 500 oyentes al mismo tiempo, audio de hasta 192 kilobits por segundo, 15 GB para AutoDJ.
-- Profesional, $15 al mes: hasta 1.000 oyentes al mismo tiempo, audio de hasta 320 kilobits por segundo, 30 GB para AutoDJ.
-- Los tres incluirían emisión en directo, AutoDJ, estadísticas de audiencia y reproductor para insertar en la web.
+## Planes de stream (borrador fuera del sitio)
+Rubén propuso por su asistente un texto con tres planes y precios (recibido el 10 de diciembre de 2026 a las 04:57). Se publicó unos minutos ese mismo día y se retiró: no va al sitio hasta confirmar las condiciones. El texto completo se guarda en borrador fuera de este repositorio, porque este repositorio es público y el borrador no debe estarlo.
 Antes de publicar hay que confirmar con Rubén: en qué plataforma se prestan, si la capacidad de oyentes es real y garantizada, si los precios incluyen impuestos y qué soporte se da. Mientras no esté confirmado, la sección del sitio sigue diciendo que no hay precio publicado y que se pida información por correo.
-Dato para la decisión: MCVHost, donde ya están los streams de Ana, publica hoy planes más baratos y con más capacidad que estos (https://mcvhost.com/es/order/radio).
 
 ## Sugerencias de Rubén
 Todas las que lleguen por su asistente (vía Main) se aplican y se anotan aquí. Hasta ahora: las descripciones de Límite FM y Onda Digital FM, y el formulario de contratación.
